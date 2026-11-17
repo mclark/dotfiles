@@ -5,6 +5,7 @@ brew "herdr"
 brew "pi-coding-agent"
 
 cask "1password"
+cask "1password-cli"
 cask "deezer"
 cask "firefox"
 cask "ghostty"

@@ -63,7 +63,7 @@ forcing upgrades of installed tools. Upgrades occur only when requested with
 Arch has its own app lists, independent of the macOS Brewfile:
 
 - `arch/packages.txt`: official repository packages (build tools, Git, Node.js, npm)
-- `arch/aur.txt`: AUR packages (currently 1Password)
+- `arch/aur.txt`: AUR packages (1Password desktop app and CLI)
 - `arch/npm.txt`: user-local npm tools (currently pi)
 
 From this checkout, run:

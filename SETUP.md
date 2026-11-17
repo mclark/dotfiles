@@ -1,5 +1,21 @@
 # Setup Guide
 
+## 1Password CLI
+
+The installer includes `1password-cli` (`op`) via Homebrew on macOS and the AUR
+on Arch Linux. Other Linux distributions require a separate installation.
+
+To connect the CLI to the desktop app:
+
+1. Open and unlock 1Password.
+2. In **Settings → Developer**, enable **Integrate with 1Password CLI**.
+3. Run `op signin` and approve the request in the app.
+4. Run `op whoami` to verify access.
+
+Account credentials and secrets are not stored in this repository.
+
+See the [1Password CLI documentation](https://developer.1password.com/docs/cli/get-started/).
+
 ## 1Password SSH Agent
 
 After installing 1Password (from the Brewfile on macOS or `arch/aur.txt` on Arch), configure it as your SSH agent for Git authentication.

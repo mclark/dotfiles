@@ -32,7 +32,8 @@ while IFS= read -r package; do
     printf 'Skipped %s; rerun after reviewing/removing its build directory.\n' "$package" >&2
     exit 1
   fi
-  (cd "$build_dir" && makepkg --syncdeps --install)
+  # Keep package-manager prompts connected to the terminal, not aur.txt.
+  (cd "$build_dir" && makepkg --syncdeps --install < /dev/tty)
 done < "$ARCH_DIR/aur.txt"
 
 # Use a user-owned prefix rather than sudo npm. Already installed packages
