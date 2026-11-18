@@ -12,6 +12,6 @@ source "$ZSH/oh-my-zsh.sh"
 # jj recent ancestors shortcut
 jjr() { jj log -r "ancestors(@, ${1:-5})"; }
 
-export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
 
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"

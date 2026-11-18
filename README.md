@@ -52,6 +52,7 @@ chezmoi's standard source-state names such as `dot_gitconfig`, `dot_zshrc`, and
 - Jujutsu
 - Herdr
 - Pi
+- Rust and Cargo
 - Ghostty
 
 Chezmoi runs `brew bundle install --no-upgrade` whenever the Brewfile changes.
@@ -63,7 +64,7 @@ forcing upgrades of installed tools. Upgrades occur only when requested with
 
 Arch has its own app lists, independent of the macOS Brewfile:
 
-- `arch/packages.txt`: official repository packages (build tools, Git, GitHub CLI, Node.js, npm)
+- `arch/packages.txt`: official repository packages (build tools, Git, GitHub CLI, Node.js, npm, Rust and Cargo)
 - `arch/aur.txt`: AUR packages (1Password desktop app and CLI)
 - `arch/npm.txt`: user-local npm tools (currently pi)
 
@@ -113,8 +114,10 @@ lives at `~/.config/oh-my-zsh/custom`, where chezmoi installs the
 Jujutsu-aware prompt.
 
 The managed `.zshrc` enables the Git and Jujutsu plugins, initializes Homebrew
-on Apple silicon, adds `~/.local/bin` to `PATH`, and sources an optional
-unmanaged `~/.zshrc.local` for machine-specific settings.
+on Apple silicon, adds `~/.local/bin` and `~/.cargo/bin` to `PATH`, and sources
+an optional unmanaged `~/.zshrc.local` for machine-specific settings.
+Rust and Cargo are installed through the OS package manager; `~/.cargo/bin`
+makes tools installed with `cargo install` available in the shell.
 
 The prompt shows the current Jujutsu change ID, local bookmarks, and conflicts.
 A yellow `git-only` marker identifies Git checkouts that have not been

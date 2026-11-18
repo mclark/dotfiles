@@ -4,6 +4,7 @@ brew "gh"
 brew "jj"
 brew "herdr"
 brew "pi-coding-agent"
+brew "rust"
 
 cask "1password"
 cask "1password-cli"
