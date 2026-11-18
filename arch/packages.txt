@@ -1,5 +1,7 @@
 base-devel
 git
+github-cli
 jujutsu
 nodejs
 npm
+wl-clipboard

@@ -1,5 +1,6 @@
 brew "bat"
 brew "chezmoi"
+brew "gh"
 brew "jj"
 brew "herdr"
 brew "pi-coding-agent"
