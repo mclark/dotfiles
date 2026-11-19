@@ -18,6 +18,7 @@ This clones the repository and runs the bootstrap script, which:
 - Installs chezmoi
 - On Arch Linux, installs the packages listed in `arch/`
 - Applies all dotfiles to your home directory
+- Sets Zsh as your login shell (may prompt for your password)
 
 On Linux, chezmoi is installed as a standalone binary in `~/.local/bin`.
 
@@ -64,7 +65,7 @@ forcing upgrades of installed tools. Upgrades occur only when requested with
 
 Arch has its own app lists, independent of the macOS Brewfile:
 
-- `arch/packages.txt`: official repository packages (build tools, Git, GitHub CLI, Node.js, npm, Rust and Cargo)
+- `arch/packages.txt`: official repository packages (build tools, Git, GitHub CLI, Node.js, npm, Rust and Cargo, Zsh)
 - `arch/aur.txt`: AUR packages (1Password desktop app and CLI)
 - `arch/npm.txt`: user-local npm tools (currently pi)
 
@@ -101,12 +102,19 @@ PATH (the managed Zsh config already does this). For Bash, add this to
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
-The Arch installer requires an interactive terminal and sudo access. It does not
-change your login shell or configure/unlock 1Password. See [SETUP.md](SETUP.md)
-for SSH agent setup. Other Linux distributions only get the existing chezmoi
-bootstrap; these package lists are Arch-specific.
+The Arch installer requires an interactive terminal and sudo access. The
+package-only installer does not change your login shell; the full bootstrap
+sets Zsh after applying dotfiles. Neither configures/unlocks 1Password. See
+[SETUP.md](SETUP.md) for SSH agent setup. Other Linux distributions need Zsh
+installed separately; these package lists are Arch-specific.
 
 ## Shell
+
+Zsh is installed by the Arch package list and is included with macOS. On both
+platforms, `chezmoi apply` checks your account's login shell and runs `chsh` only
+when it needs changing. This may require your password in an interactive
+terminal. Log out and back in afterward, or run `exec zsh -l` to use the managed
+prompt immediately in the current terminal.
 
 Oh My Zsh is managed as a chezmoi archive external and refreshed weekly.
 Generated cache files are left outside chezmoi's ownership. Custom configuration

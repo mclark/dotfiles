@@ -6,3 +6,4 @@ nodejs
 npm
 rust
 wl-clipboard
+zsh
