@@ -154,7 +154,12 @@ preserved.
 ```
 
 Chezmoi creates per-skill links in `~/.agents/skills` and links the shared
-instructions to `~/.copilot/copilot-instructions.md`. Harness-specific behavior
+instructions to `~/.copilot/copilot-instructions.md`.
+
+Pi also gets a global extension, `~/.pi/agent/extensions/keep-awake.ts`, that
+keeps the computer from idling into sleep while an agent is working
+(`systemd-inhibit` on Linux, `caffeinate` on macOS). It is released when the
+agent settles or pi exits. Run `/reload` in open pi sessions after applying. Harness-specific behavior
 belongs in that harness's configuration package, and private work behavior
 belongs in a private overlay.
 
