@@ -48,6 +48,7 @@ chezmoi's standard source-state names such as `dot_gitconfig`, `dot_zshrc`, and
 
 `~/.Brewfile` declares the baseline macOS tools:
 
+- bat
 - chezmoi
 - GitHub CLI (`gh`)
 - Jujutsu
@@ -65,7 +66,7 @@ forcing upgrades of installed tools. Upgrades occur only when requested with
 
 Arch has its own app lists, independent of the macOS Brewfile:
 
-- `arch/packages.txt`: official repository packages (build tools, Git, GitHub CLI, Node.js, npm, Rust and Cargo, Zsh)
+- `arch/packages.txt`: official repository packages (bat, build tools, Git, GitHub CLI, Node.js, npm, Rust and Cargo, Zsh)
 - `arch/aur.txt`: AUR packages (1Password desktop app and CLI)
 - `arch/npm.txt`: user-local npm tools (currently pi)
 
