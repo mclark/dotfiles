@@ -4,9 +4,7 @@ Before replacing an existing owner, confirm:
 
 ## Guidance
 
-- The configuration addresses a repeated need, meaningful risk, or recurring capability.
-- Each behavior has one canonical owner at the narrowest correct scope.
-- Always-on rules, conditional skills, and detailed references are separated intentionally.
+- Each behavior has one owner, and other locations only point to it.
 - Existing behavior is preserved or deliberately removed.
 
 ## Delivery
@@ -20,9 +18,3 @@ Before replacing an existing owner, confirm:
 - Public material contains only public context and generic examples.
 - Runtime state and authentication material remain untracked.
 - Retained external material records its source, pin, and permission or license basis.
-
-## Completion
-
-- Relevant syntax checks and behavior tests pass.
-- `jj status`, `jj diff`, and the revision stack match the intended ownership.
-- Changes remain local until publication is requested or belongs to the established workflow.

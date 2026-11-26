@@ -21,15 +21,14 @@ Use:
 
 ## Write executable guidance
 
-- Give each statement one decision.
-- State policy as outcomes or decision order.
-- State procedures as ordered actions with observable completion and blocked results.
+- Trust the agent's general competence. Guide judgment the agent would otherwise lack, such as preferences, constraints, and known pitfalls, rather than routine tool usage.
+- State policy as outcomes and the reasons behind them.
+- Use ordered steps only when order matters, with observable completion and blocked results.
 - Keep demonstrated safety gates visible where the risky action occurs.
+- Reference related skills by name instead of restating their guidance.
 
 Read the [skill mechanics reference](./references/skill-mechanics.md) when creating or renaming a skill.
 
 ## Migrate deliberately
 
 Read the [provenance reference](./references/provenance.md) before adapting external material. Read the [validation checklist](./references/validation.md) before replacing an existing owner.
-
-Keep configuration changes local until publication is requested or belongs to the established workflow. Keep private context in the private overlay and runtime state untracked.

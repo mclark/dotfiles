@@ -13,7 +13,7 @@ Do not repeat detailed context that is already explained well in an issue, discu
 
 Checklists can help track work, but they are not a substitute for explaining the work to another person.
 
-Follow the target repository's templates and conventions.
+Follow the target repository's templates and conventions; the `github-cli` skill covers template discovery.
 
 ## Choose the operation
 
@@ -39,9 +39,7 @@ Before returning a draft:
 
 1. Identify the main point and what the reader needs to understand, decide, or do.
 2. Remove any paragraph, section, bullet, or question whose absence would not change that.
-3. Replace repeated background with a short summary and a link to the durable source.
-4. Merge headings when the draft reads like a report or template rather than a message to another person.
-5. Move independently understandable work or design questions into linked issues instead of keeping every detail inline.
+3. Merge headings when the draft reads like a report or template rather than a message to another person.
 
 ## Pull requests
 
@@ -50,7 +48,7 @@ Write for the narrow audience reviewing the change. Assume they will read the de
 - Explain the context, why the change is needed, and why the implementation took this shape.
 - Call out important tradeoffs, alternatives, scope boundaries, and details that deserve reviewer attention.
 - Describe the risk level and the rollout, observability, mitigation, and rollback plan that fit the actual risk.
-- Explain how the change was tested or otherwise verified.
+- Explain how the change was verified, citing only checks that actually ran.
 - Follow the repository template, but do not add ceremonial sections that convey no useful information.
 
 ## Issues
@@ -59,28 +57,11 @@ Write for the team first, while remaining understandable across the organization
 
 - Keep each issue focused on one logical piece of work.
 - Start with a short narrative describing the current situation, the desired change, and why it matters.
-- Link evidence and prior context near the claims they support.
 - Use headings, bullets, and checkboxes only when they make the issue easier to read or track.
 - Do not manufacture acceptance criteria or exhaustive validation sections when the outcome is already clear.
 - Preserve real uncertainty as an open question instead of disguising it as a requirement.
 - Include only unresolved questions that block understanding or progress. Do not turn every implementation choice or edge case into a review point.
-- Split independently understandable work into sub-issues rather than expanding the parent into a long checklist. Keep the parent readable and use up to three levels of hierarchy when that clarifies the work.
-
-### Hierarchy
-
-When using an Epic, Batch, and Task hierarchy:
-
-- An **Epic** describes the overall outcome, major constraints, and child workstreams. It contains Batches without repeating their gap lists or implementation details.
-- A **Batch** owns one coherent workstream. It explains the related gaps or outcomes and decomposes them into Tasks.
-- A **Task** is a concrete leaf unit of work that should usually map closely to one pull request or deliverable.
-- An analysis or investigation issue is a leaf Task. Its parent owns any implementation work that follows from the findings.
-- Each parent summarizes why a child exists; the child owns the detail.
-
-Represent this structure with GitHub's native metadata:
-
-- Set the issue type field instead of adding type prefixes such as `[Epic]`, `[Batch]`, or `[Task]` to titles.
-- Use parent and sub-issue relationships for hierarchy instead of simulating it with task lists or plain links.
-- Do not add labels that merely duplicate the issue type. Reserve labels for independent attributes that remain useful across types.
+- Split independently understandable work into sub-issues rather than expanding the parent into a long checklist. Use the `github-epic-organization` skill when the work needs an Epic, Batch, and Task hierarchy.
 
 ## Discussions
 
