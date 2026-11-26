@@ -7,5 +7,6 @@ jujutsu
 nodejs
 npm
 rust
+spectacle
 wl-clipboard
 zsh
