@@ -14,4 +14,12 @@ jjr() { jj log -r "ancestors(@, ${1:-5})"; }
 
 export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
 
+# Helix installs as hx on Homebrew and helix on Arch Linux.
+if (( $+commands[hx] )); then
+  export EDITOR=hx VISUAL=hx
+elif (( $+commands[helix] )); then
+  export EDITOR=helix VISUAL=helix
+  alias hx=helix
+fi
+
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"

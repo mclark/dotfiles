@@ -126,6 +126,8 @@ Jujutsu-aware prompt.
 The managed `.zshrc` enables the Git and Jujutsu plugins, initializes Homebrew
 on Apple silicon, adds `~/.local/bin` and `~/.cargo/bin` to `PATH`, and sources
 an optional unmanaged `~/.zshrc.local` for machine-specific settings.
+It sets Helix as `EDITOR` and `VISUAL` (used by Git and Jujutsu) and, on Arch,
+aliases `hx` to `helix`. Override them in `~/.zshrc.local` if needed.
 Rust and Cargo are installed through the OS package manager; `~/.cargo/bin`
 makes tools installed with `cargo install` available in the shell.
 
