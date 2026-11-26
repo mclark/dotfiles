@@ -2,6 +2,7 @@ bat
 base-devel
 git
 github-cli
+helix
 jujutsu
 nodejs
 npm
