@@ -136,10 +136,5 @@ ensure_chezmoi
 chezmoi init --apply --source "$DOTFILES_DIR"
 
 if [ "$upgrade" -eq 1 ]; then
-  if [ "$(uname -s)" != "Darwin" ]; then
-    warn "--upgrade is only supported on macOS"
-    exit 2
-  fi
-
   brew bundle upgrade --file "$HOME/.Brewfile"
 fi
