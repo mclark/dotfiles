@@ -60,9 +60,12 @@ missing Jujutsu name or email from the Git configuration.
 
 Shared instructions in [`.agents/AGENTS.md`](.agents/AGENTS.md) are linked into
 each harness, and each skill in [`.agents/skills/`](.agents/skills/) is linked
-into `~/.agents/skills`. Pi also gets a
-[keep-awake extension](home/dot_pi/agent/extensions/keep-awake.ts) that prevents
-idle sleep while an agent works; run `/reload` in open sessions after applying.
+into `~/.agents/skills`. Pi also gets extensions in
+[`home/dot_pi/agent/extensions/`](home/dot_pi/agent/extensions/): a
+keep-awake extension that prevents idle sleep while an agent works, plus
+unmodified copies of Pi's bundled examples for subagents, questionnaires,
+handoff, todos, GitHub issue completion, and footer status. Run `/reload` in
+open sessions after applying.
 
 Harness-specific behavior belongs in that harness's configuration package, and
 private work behavior in a private overlay. Credentials, sessions, caches, and
